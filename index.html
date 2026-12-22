@@ -1,67 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web sederhana untuk belajar Git, berisi data diri pembuat dan formulir pesan.">
     <title>Belajar GIT</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>
-        Ini adalah web untuk belajar git
-    </h1>
+    <header class="site-header">
+        <div class="container">
+            <h1>Ini adalah web untuk belajar git</h1>
+            <p class="subtitle">Sebuah halaman sederhana berisi data diri pembuat dan formulir pesan.</p>
+        </div>
+    </header>
 
-    <div id="main">
-        <h2>Data Diri Pembuat</h2>
-        <table id="datadiri" border="1" align="center">
-            <tr>
-                <th>
-                    Nama
-                </th>
-                <td>
-                    Dani Irawanto
-                </td>
-            </tr>
-            <tr>
-                <th>Alamat</th>
-                <td>Dsn. Boro, RT:02/RW:01, Ds.Boro, Kec.Selorejo </td>
-            </tr>
-            <tr>
-                <th>TTL</th>
-                <td>Blitar, 12 - November - 2006</td>
-            </tr>
-            <tr>
-                <th>Pekerjaan</th>
-                <td>Mahasiswa</td>
-            </tr>
-        </table>
-        <br>
-        <form action="">
-            <table id="pesan" border="1">
-                <tr>
-                    <label for="nama">
-                        Nama : <input type="text" name="nama" id="nama">
-                    </label>
-                    <br>
-                    <label for="email">
-                        email : <input type="email" name="email" id="email">
-                    </label>
-                    <br>
-                    <textarea name="pesan" id="pesan" cols="30" rows="10">Pesan</textarea>
-                    <br>
-                    <button type="button" id="kirim">Kirim</button>
-                </tr>
-            </table>
-        </form>
+    <main id="main" class="container">
+        <section class="card" aria-labelledby="judul-data-diri">
+            <div class="card-heading">
+                <span class="avatar" aria-hidden="true">DI</span>
+                <h2 id="judul-data-diri">Data Diri Pembuat</h2>
+            </div>
+            <div class="table-wrap">
+                <table id="datadiri">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Nama</th>
+                            <td>Dani Irawanto</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Alamat</th>
+                            <td>Dsn. Boro, RT:02/RW:01, Ds.Boro, Kec.Selorejo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">TTL</th>
+                            <td>Blitar, 12 - November - 2006</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pekerjaan</th>
+                            <td>Mahasiswa</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-        <span>
-            <p id="outNama"></p>
-            <p id="outEmail"></p>
-            <p id="outPesan"></p>
-        </span>
-    </div>
-    
+        <section class="card" aria-labelledby="judul-form">
+            <h2 id="judul-form">Kirim Pesan</h2>
+            <form id="formPesan" action="#" method="post">
+                <div class="field">
+                    <label for="nama">Nama</label>
+                    <input type="text" name="nama" id="nama" autocomplete="name" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" autocomplete="email" placeholder="nama@contoh.com" required>
+                </div>
+                <div class="field">
+                    <label for="pesan">Pesan</label>
+                    <textarea name="pesan" id="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+                <button type="submit" id="kirim">Kirim</button>
+            </form>
+
+            <div id="hasil" class="hasil" aria-live="polite" hidden>
+                <h3>Hasil yang dikirim</h3>
+                <dl>
+                    <div>
+                        <dt>Nama</dt>
+                        <dd id="outNama"></dd>
+                    </div>
+                    <div>
+                        <dt>Email</dt>
+                        <dd id="outEmail"></dd>
+                    </div>
+                    <div>
+                        <dt>Pesan</dt>
+                        <dd id="outPesan"></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Belajar Git &mdash; dibuat dengan HTML, CSS, dan JavaScript.</p>
+        </div>
+    </footer>
+
     <script src="js/script.js"></script>
-
 </body>
 </html>

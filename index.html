@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar GIT</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>
+        Ini adalah web untuk belajar git
+    </h1>
+
+    <div id="main">
+        <h2>Data Diri Pembuat</h2>
+        <table id="datadiri" border="1" align="center">
+            <tr>
+                <th>
+                    Nama
+                </th>
+                <td>
+                    Dani Irawanto
+                </td>
+            </tr>
+            <tr>
+                <th>Alamat</th>
+                <td>Dsn. Boro, RT:02/RW:01, Ds.Boro, Kec.Selorejo </td>
+            </tr>
+            <tr>
+                <th>TTL</th>
+                <td>Blitar, 12 - November - 2006</td>
+            </tr>
+            <tr>
+                <th>Pekerjaan</th>
+                <td>Mahasiswa</td>
+            </tr>
+        </table>
+        <br>
+        <form action="">
+            <table id="pesan" border="1">
+                <tr>
+                    <label for="nama">
+                        Nama : <input type="text" name="nama" id="nama">
+                    </label>
+                    <br>
+                    <label for="email">
+                        email : <input type="email" name="email" id="email">
+                    </label>
+                    <br>
+                    <textarea name="pesan" id="pesan" cols="30" rows="10">Pesan</textarea>
+                    <br>
+                    <button type="button" id="kirim">Kirim</button>
+                </tr>
+            </table>
+        </form>
+
+        <span>
+            <p id="outNama"></p>
+            <p id="outEmail"></p>
+            <p id="outPesan"></p>
+        </span>
+    </div>
+    
+    <script src="js/script.js"></script>
+
+</body>
+</html>
